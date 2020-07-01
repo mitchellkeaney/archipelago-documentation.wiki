@@ -1,5 +1,3 @@
-## Archipelago Advisory Board Agenda (2020.06.25)
-
 Zoom meeting: https://us02web.zoom.us/j/88039875064?pwd=Z0JrRDFOQ0FQTVVlUDE1aVBHZTZPUT09
 
 ### Welcome!
